@@ -365,6 +365,12 @@ window-rule {
     opacity 0.71
 }
 
+// @id=wr_1796561501510483503 @name=io.github.ranrar.Marco
+window-rule {
+    match app-id="^io.github.ranrar.Marco$"
+    opacity 0.80
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"

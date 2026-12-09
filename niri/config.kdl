@@ -342,3 +342,5 @@ output "sunshine" {
     position x=0 y=0
 }
 
+
+include "dms-theme-sync.kdl"
