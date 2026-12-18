@@ -371,6 +371,12 @@ window-rule {
     opacity 0.80
 }
 
+// @id=wr_1797595193162414684 @name=org.cachyos.hello
+window-rule {
+    match app-id="^org.cachyos.hello$"
+    opacity 0.76
+}
+
 // @id=dms-window-opaque @name=DMS Window Opaque
 window-rule {
     match app-id="^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$"
